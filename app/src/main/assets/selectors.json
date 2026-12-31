@@ -1,0 +1,82 @@
+{
+  "schema_version": 12,
+  "app_version": "8.0.0",
+  "notes": "O7FC v8.0.0 PRO (FC 27 Commercial Edition): Real FC 27 loans===-1 & endTime & isEnrolledInAcademy() guards, UTHomeHubViewController live hook, UTItemEntity empty-slot fix, saveChallenge validation + getSBCValidationSkip, 3 live themes, interactive Fodder Matrix, Pulls Trophy Shelf & Setup Wizard.",
+  "routes": {
+    "home": [
+      ".ut-home-hub-view",
+      ".ut-hub-view",
+      ".ut-tile-hub-view",
+      ".ut-tab-bar-item.icon-home.selected"
+    ],
+    "sbc": [
+      ".ut-sbc-hub-view",
+      ".ut-sbc-set-tile-view",
+      ".ut-sbc-challenge-table-row-view",
+      ".ut-squad-pitch-view",
+      ".ut-one-click-sbc-work-area-view"
+    ],
+    "store": [
+      ".ut-store-hub-view",
+      ".ut-store-pack-details-view"
+    ],
+    "transfers": [
+      ".ut-transfer-hub-view",
+      ".ut-market-search-filters-view"
+    ],
+    "club": [
+      ".ut-club-hub-view",
+      ".ut-club-search-results-view"
+    ],
+    "home_container": ".ut-home-hub-view, .ut-home-view, .HomeHubView, .ut-hub-view, .ut-tile-hub-view",
+    "nav_content": ".ut-navigation-container-view--content"
+  },
+  "hud": {
+    "coins_selectors": [
+      ".view-navbar-currency-coins",
+      "[class*='currency-coins']"
+    ],
+    "bottom_nav_bar": [
+      ".ut-tab-bar",
+      "nav.ut-tab-bar"
+    ],
+    "ea_dialogs": [
+      ".ea-dialog-view",
+      ".ut-dialog-view",
+      ".ut-modal-view",
+      ".dialog-body",
+      ".ut-sbc-challenge-requirements-view"
+    ]
+  },
+  "sbc": {
+    "pitch_slots": ".ut-squad-pitch-view .ut-squad-slot-view",
+    "set_tiles": ".ut-sbc-set-tile-view",
+    "requirement_items": [
+      ".ut-sbc-challenge-requirements-view li",
+      ".sbc-requirements-checklist li",
+      ".ut-sbc-challenge-requirements-view .requirement-text",
+      ".ut-sbc-challenge-requirements-view .sbc-requirement-item",
+      ".ut-sbc-challenge-requirements-view [class*='requirement']"
+    ],
+    "one_click_work_area": ".ut-one-click-sbc-work-area-view",
+    "one_click_score_value": ".ut-one-click-sbc-header-view--score-value",
+    "one_click_requirements": ".ut-one-click-sbc-header-view--requirements",
+    "use_squad_builder_btn": ".ut-sbc-squad-overview-view button, .ut-squad-overview-view button, .ut-squad-pitch-view",
+    "submit_buttons": [
+      ".ut-sbc-squad-overview-view button.call-to-action",
+      ".ut-squad-overview-view button.call-to-action",
+      ".ut-one-click-sbc-work-area-view button.call-to-action",
+      ".ut-sbc-challenge-details-view button.call-to-action"
+    ]
+  },
+  "market_filters": {
+    "quality_btn": ".ut-search-filter-control--row-button",
+    "max_buy_now_input": "input.ut-number-input-control",
+    "search_btn": ".btn-standard.call-to-action"
+  },
+  "gallery_policy": {
+    "web_app_native_gallery": false,
+    "third_icon_is_gallery_tokens": false,
+    "grading_location": "in_game_only"
+  }
+}

@@ -1,0 +1,54 @@
+name: Test & Build O7FC v8.0.0 PRO APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate JS Assets & Tests Syntax
+        run: |
+          node --check app/src/main/assets/o7fc_solver.js
+          node --check app/src/main/assets/o7fc_api.js
+          node --check app/src/main/assets/o7fc_runner.js
+          node --check app/src/main/assets/o7fc_ui.js
+          node --check tests/solver.test.js
+          node --check tests/audit_ui_bridge.js
+
+      - name: Run O7FC v8.0 PRO Solver & FC 27 Math Unit Tests
+        run: node tests/solver.test.js
+
+      - name: Run Automated 100% UI Button & Kotlin Bridge Audit
+        run: node tests/audit_ui_bridge.js
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Build Debug APK
+        run: gradle assembleDebug --stacktrace
+
+      - name: Upload O7FC v8.0.0 PRO APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: O7FC-v8.0.0-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          retention-days: 30

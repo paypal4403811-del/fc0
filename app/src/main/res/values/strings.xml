@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">O7FC</string>
+    <string name="oled_saver_title">O7FC v8.0 PRO · OLED SAVER</string>
+    <string name="oled_saver_pause">إيقاف مؤقت</string>
+    <string name="oled_saver_stop">إيقاف فوري</string>
+    <string name="oled_saver_wake">إظهار الشاشة</string>
+    <string name="price_sheet_title">أسعار السوق الحية</string>
+    <string name="price_sheet_external">المتصفح</string>
+    <string name="price_sheet_close">إغلاق</string>
+</resources>

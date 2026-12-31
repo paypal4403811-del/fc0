@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.O7FC" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/o7_accent</item>
+        <item name="colorOnPrimary">@color/o7_bg</item>
+        <item name="colorSurface">@color/o7_surface</item>
+        <item name="colorOnSurface">@color/o7_white</item>
+        <item name="android:statusBarColor">@color/o7_bg</item>
+        <item name="android:navigationBarColor">@color/o7_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

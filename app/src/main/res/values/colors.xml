@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="o7_bg">#0C1320</color>
+    <color name="o7_surface">#141E30</color>
+    <color name="o7_accent">#10B981</color>
+    <color name="o7_indigo">#6366F1</color>
+    <color name="o7_white">#F4F8FB</color>
+    <color name="o7_muted">#8FA3B8</color>
+    <color name="o7_black">#000000</color>
+</resources>
